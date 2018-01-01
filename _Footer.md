@@ -1,1 +1,1 @@
-&copy; 2017-2018 - jseidl.at
+&copy; 2017-2018 - jseidl.at | Version: 2.0.0 - Docs-Version: 1.0.0
