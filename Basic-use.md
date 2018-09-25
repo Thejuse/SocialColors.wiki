@@ -16,7 +16,6 @@ You can also use it as an hover color using the CSS Prefix `sc-hover`
 `<div class="sc sc-instagram sc-hover"></div>`
 
 #### Background-color
-#### Color
   
 For a backgroundcolor you using the CSS Prefix `sc`, the brand name & `sc-background`
 `<p class="sc sc-instagram sc-background>Test</p>"`
