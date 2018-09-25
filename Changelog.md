@@ -1,21 +1,73 @@
-## 2.0.2
-Added NPM Support `npm install socialcolors`
+## [3.0.0] - 2018-09-25
+### Added
+- Alibaba Color (ticket-13)
+- Airbnb Color (ticket-14)
+- AngularJS Color (ticket-12)
+- Asana Color (ticket-16)
+- Background Color & Background Hover (ticket-11)
+- Adobe Color
+- Deezer Color
+- Ebay Color
+- Etsy Color
+- Everynote Color
+- Fontawesome Color
+- Heroku Color
+- Ikea Color
+- Viber Color
+- Vuejs Color
+- WeChat Color
+- Yahoo Color
+- Yelp Color
+- Zendesk Color
+- 500px Color
+- Bandcamp Color
+- Basecamp Color
+- Bing Color
+- Box Color
+- Buffer Color
+- Cloudflare Color
+- Flicker Color
 
-Added New Colors:
-* Algolia
-* Drupal
-* Discord
-* DigitalOcean
-* DeviantArt
-* Kundenmeister
+### Changed
+- Building Colors with loop (ticket-17)
 
-## 2.0.1
-* Added NPM-Repo
+### Removed
+- Less support
+- Kundenmeister Color (ticket-15)
+- Color Black & White
 
-## 2.0.0
-Complete recode
-Added Colors
-* Google-plus
-* Xing
-* SketchApp
-* Shopware
+## [2.2.0] - 2018-08-31
+### Added
+- VK Color
+- Changelog.md
+- Skype Color
+
+## [2.0.2] - 2018-02-20
+### Added
+- NPM Support
+- Algolia Color
+- Drupal Color
+- Discord Color
+- DigitalOcean Color
+- DeviantArt Color
+- Kundenmeister Color
+
+## [2.0.0] - 2018-01-01
+### Added
+- Complete recode
+- Google-Plus
+- Xing
+- SketchApp
+- Shopware
+
+### Changed
+- headerData to footerData   
+- minifyed Javascript code
+- ConstantNames -> Added Prefix
+
+## [1.1.0] - 2018-10-28
+### Added
+- SCSS support
+
+## [1.0.0] - 2017-10-28
+- Initial Release
