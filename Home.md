@@ -1,4 +1,1 @@
-> # INFORMATION
-> Wiki currently under construction!
-
-Welcome to the SocialColors wiki!
+New Wiki: [docs.socialcolors.net](https://docs.socialcolors.net)
